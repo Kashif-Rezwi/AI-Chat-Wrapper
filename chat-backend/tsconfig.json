@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    // Basic Options
+    "target": "ES2022",
+    "module": "ES2022", 
+    "moduleResolution": "node",
+    
+    // Output
+    "outDir": "dist",
+    "rootDir": "src",
+    
+    // Type Checking
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    
+    // Module System
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    
+    // Other
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "sourceMap": true
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
